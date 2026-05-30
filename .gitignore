@@ -216,3 +216,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project-specific data and artifacts
+data/raw/
+data/processed/
+data/interim/
+models/saved/
+*.parquet
+*.csv
+
+# Environment files
+.env.local
+
+# Editor
+.vscode/
+.idea/
